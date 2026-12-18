@@ -12,5 +12,4 @@
 - Local RAG Pipeline — Ollama + ChromaDB + LangChain
 - Creating COMSOL-native Domains from Mesh Points Cloud Data
 - HPC Job Management Tools
-- Pendulum Dynamics Analyzer
 - COSMO-SAC Activity Coefficient Model
